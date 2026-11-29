@@ -1,0 +1,87 @@
+{
+  "game": "LE1",
+  "description": "Appearance Modification Menu + mods using it.",
+  "restorebeforeinstall": false,
+  "mods": [
+    {
+      "moddescpath": "LE1\\Appearance Modification Menu\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:51:07.3935547-03:00",
+      "moddeschash": "ddcfd9594fb0ca8068ba606d451bf0a6",
+      "moddescsize": 405,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/2513?tab=files&file_id=10382",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Appearance Modification Menu"
+    },
+    {
+      "moddescpath": "LE1\\Cerberus Prototype Pack (AMM Addon)\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:51:09.8243707-03:00",
+      "moddeschash": "469f4c7b1585dbf4682c1dedf1a9f2da",
+      "moddescsize": 575,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/2326?tab=files&file_id=11991",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Cerberus Prototype Pack (AMM Addon)"
+    },
+    {
+      "moddescpath": "LE1\\Galactic Arsenal Pack (AMM Addon)\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:51:10.6057992-03:00",
+      "moddeschash": "819c1cef3816b3968587323721051d35",
+      "moddescsize": 528,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/2358?tab=files&file_id=10244",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Galactic Arsenal Pack (AMM Addon)"
+    },
+    {
+      "moddescpath": "LE1\\N7 Warfare Pack (AMM Addon)\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:51:19.9925901-03:00",
+      "moddeschash": "21a798c01f8f413bc4f57ddb171cec90",
+      "moddescsize": 4272,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/2325?tab=files&file_id=10242",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "9280F942"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "N7 Warfare Pack (AMM Addon)"
+    },
+    {
+      "moddescpath": "LE1\\Squadmate Appearance Pack (AMM Addon)\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:51:25.3158208-03:00",
+      "moddeschash": "fe9d79510625e999c6e174c19e0fa031",
+      "moddescsize": 1219,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/2335?tab=files&file_id=10245",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "EC35D50B",
+          "OriginalValue": "EC35D50B"
+        },
+        {
+          "IsPlus": true,
+          "Key": "6B4380FC",
+          "OriginalValue": "6B4380FC"
+        }
+      ],
+      "allchosenoptions": [
+        "EC35D50B",
+        "6B4380FC"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Squadmate Appearance Pack (AMM Addon)"
+    }
+  ],
+  "asimods": [],
+  "texturemodfiles": [],
+  "queuename": "LE1-DRL-2b-AMM",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}

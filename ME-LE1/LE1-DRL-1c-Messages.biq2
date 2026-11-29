@@ -1,0 +1,47 @@
+{
+  "game": "LE1",
+  "description": "Private Message Terminal + mods using it.",
+  "restorebeforeinstall": false,
+  "mods": [
+    {
+      "moddescpath": "LE1\\Private Message Terminal (LE1)\\moddesc.ini",
+      "configurationtime": "0001-01-01T00:00:00",
+      "moddeschash": "05089bd74a3908d7b7c617ccb17b41fc",
+      "moddescsize": 587,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1525?tab=files&file_id=9124",
+      "userchosenoptions": null,
+      "allchosenoptions": null,
+      "haschosenoptions": false,
+      "IsStandalone": true,
+      "modname": "Private Message Terminal (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\A Little Help From My Friends (LE1)\\moddesc.ini",
+      "configurationtime": "0001-01-01T00:00:00",
+      "moddeschash": "1a1aa0f81aa83b004b6bd452918a6ef7",
+      "moddescsize": 510,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1526?tab=files&file_id=9125",
+      "userchosenoptions": null,
+      "allchosenoptions": null,
+      "haschosenoptions": false,
+      "IsStandalone": true,
+      "modname": "A Little Help From My Friends (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\Eclectic Emails (LE1)\\moddesc.ini",
+      "configurationtime": "0001-01-01T00:00:00",
+      "moddeschash": "fe85ecb21d83dba5b321e38636d3e5dd",
+      "moddescsize": 567,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1563?tab=files&file_id=7424",
+      "userchosenoptions": null,
+      "allchosenoptions": null,
+      "haschosenoptions": false,
+      "IsStandalone": true,
+      "modname": "Eclectic Emails (LE1)"
+    }
+  ],
+  "asimods": [],
+  "texturemodfiles": [],
+  "queuename": "LE1-DRL-1c-Messages",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}

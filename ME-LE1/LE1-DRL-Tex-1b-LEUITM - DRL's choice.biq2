@@ -1,0 +1,46 @@
+{
+  "game": "LE1",
+  "description": "DRL's selection for LEUITM variants.",
+  "restorebeforeinstall": false,
+  "mods": [],
+  "asimods": [],
+  "texturemodfiles": [
+    {
+      "hash": "4698343c629b32ee5547e3b6bf00d557",
+      "size": 54551552,
+      "path": "LE1\\AsariLE1DPCompatLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "bb5d1395841ce4a53ab94cf580ae31ac",
+      "size": 17885152,
+      "path": "LE1\\GarrusArmorLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "0b50c957989c441ea2f2a38d8f250efb",
+      "size": 14923714,
+      "path": "LE1\\LiaraLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "335bf1acaf4e01c196d737f0677cc970",
+      "size": 106018870,
+      "path": "LE1\\TaliVisFaceLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "4189fe96ee402d140dab42ad46be7c17",
+      "size": 38589107,
+      "path": "LE1\\WrexBattleHardenedLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    }
+  ],
+  "queuename": "LE1-DRL-Tex-1b-LEUITM - DRL's choice",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}

@@ -1,0 +1,32 @@
+{
+  "game": "LE1",
+  "description": "ME¹LLO",
+  "restorebeforeinstall": false,
+  "mods": [
+    {
+      "moddescpath": "LE1\\ME¹LLO\\moddesc.ini",
+      "configurationtime": "2025-03-14T13:05:51.0369934-03:00",
+      "moddeschash": "9828cd414fc4449f843f2f7610f894f7",
+      "moddescsize": 7182,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1500?tab=files&file_id=7292",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "Option8_None",
+          "OriginalValue": "Option8_None"
+        }
+      ],
+      "allchosenoptions": [
+        "Option8_None",
+        "777C95D5"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "ME¹LLO"
+    }
+  ],
+  "asimods": [],
+  "texturemodfiles": [],
+  "queuename": "LE1-DRL-3a-MELLO",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}

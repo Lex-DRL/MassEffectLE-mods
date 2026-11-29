@@ -1,0 +1,53 @@
+{
+  "game": "LE1",
+  "description": "DRL's tex-mod selection AFTER the install of ALOT/LEUITM.",
+  "restorebeforeinstall": false,
+  "mods": [],
+  "asimods": [],
+  "texturemodfiles": [
+    {
+      "hash": "08858facb86cbc15d95735a6ab80764b",
+      "size": 44109909,
+      "path": "LE1\\Annabellya_LE1_GTFET_FullVersion_V1.6.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "9aa7d07287164f3c14f758657b60a341",
+      "size": 9414819,
+      "path": "LE1\\S12_LiaraAndOthersArmpatchGibberishReplacerV2_Z19Edition.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "fcd08052f3c1765531f39fc4f84db25a",
+      "size": 3607077,
+      "path": "LE1\\SSLE_Yellow_Slitted_Eyes.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "5ca5da0d65cb7fe5103872274fe39b3b",
+      "size": 929446,
+      "path": "LE1\\UniqueMoonsGMapPics.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "5999ba6a818ae15e9a9e5fa097ae17b9",
+      "size": 1541288,
+      "path": "LE1\\Wraith Eyes 2.0.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "3f3dee4c6e49070590acda3192ae139f",
+      "size": 7192958,
+      "path": "LE1\\Sol Textures 2024_UpdatedEarth.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    }
+  ],
+  "queuename": "LE1-DRL-Tex-2-post-ALOT-LEUITM",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}

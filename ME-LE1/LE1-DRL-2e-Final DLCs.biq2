@@ -1,0 +1,138 @@
+{
+  "game": "LE1",
+  "description": "DLC mods installed AFTER all others.",
+  "restorebeforeinstall": false,
+  "mods": [
+    {
+      "moddescpath": "LE1\\Charted Worlds (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:52:58.5561655-03:00",
+      "moddeschash": "be5cc230bd9c89f975452c4bfd97152e",
+      "moddescsize": 388,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/524?tab=files&file_id=10211",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Charted Worlds (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\Galaxy Map Trackers (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:52:59.5236288-03:00",
+      "moddeschash": "4d435bd9cacf44418cad615a7cdf68e5",
+      "moddescsize": 428,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/426?tab=files&file_id=10285",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Galaxy Map Trackers (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\Mission Timings\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:52:59.6929106-03:00",
+      "moddeschash": "d7dd5e348782a4208ce19941ab92879e",
+      "moddescsize": 658,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/754?tab=files&file_id=2615",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Mission Timings"
+    },
+    {
+      "moddescpath": "LE1\\Morlan's 'Famous' Iconic Armor Shop\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:52:59.9020452-03:00",
+      "moddeschash": "d98ecf81745ce5904653cb23dfde46f7",
+      "moddescsize": 404,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/684?tab=files&file_id=3090",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Morlan's 'Famous' Iconic Armor Shop"
+    },
+    {
+      "moddescpath": "LE1\\Alliance Uniform Consistency\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:53:22.7356869-03:00",
+      "moddeschash": "8e7bfb56f3908acadfaf63bde584f24f",
+      "moddescsize": 3507,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/799?tab=files&file_id=10568",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "6B613BE3",
+          "OriginalValue": "6B613BE3"
+        },
+        {
+          "IsPlus": true,
+          "Key": "CD02830D",
+          "OriginalValue": "CD02830D"
+        }
+      ],
+      "allchosenoptions": [
+        "B7C239CD",
+        "441FAD3B",
+        "6B613BE3",
+        "CD02830D"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Alliance Uniform Consistency"
+    },
+    {
+      "moddescpath": "LE1\\ME3 Alliance Marine Armor for LE1\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:54:01.4224019-03:00",
+      "moddeschash": "b3b154ea0a0d3d8c115f0b4c9a89e42b",
+      "moddescsize": 8177,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/838?tab=files&file_id=3881",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "535A6FB2",
+          "OriginalValue": "535A6FB2"
+        },
+        {
+          "IsPlus": true,
+          "Key": "811697AA",
+          "OriginalValue": "811697AA"
+        },
+        {
+          "IsPlus": true,
+          "Key": "B14FC413",
+          "OriginalValue": "B14FC413"
+        },
+        {
+          "IsPlus": true,
+          "Key": "6261F06C",
+          "OriginalValue": "6261F06C"
+        }
+      ],
+      "allchosenoptions": [
+        "535A6FB2",
+        "811697AA",
+        "B14FC413",
+        "6261F06C",
+        "0ACCE305"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "ME3 Alliance Marine Armor for LE1"
+    },
+    {
+      "moddescpath": "LE1\\Normandy Rapid Transit\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:54:02.0751141-03:00",
+      "moddeschash": "cb5e143e5de53330118bcb86f95ba4cb",
+      "moddescsize": 545,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/755?tab=files&file_id=12277",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Normandy Rapid Transit"
+    }
+  ],
+  "asimods": [],
+  "texturemodfiles": [],
+  "queuename": "LE1-DRL-2e-Final DLCs",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}

@@ -1,0 +1,18 @@
+{
+  "game": "LE1",
+  "description": "Much of the lighting and shadows you see in-game are pre-rendered and stored as textures. These textures have not been improved for LE, which results in blocky shadows pretty much everywhere in the games (see screenshots). ISL fixes this by running the textures through a state-of-the-art, neural network-based denoising, antialiasing and upscaling process for about 40,000 light and shadow maps across the trilogy.",
+  "restorebeforeinstall": false,
+  "mods": [],
+  "asimods": [],
+  "texturemodfiles": [
+    {
+      "hash": "ff481b3f15eb2444c7c3e989eabaa184",
+      "size": 10468930521,
+      "path": "G:\\ME3TweaksModManager\\mods\\Textures\\LE1\\ISL_LE1.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    }
+  ],
+  "queuename": "LE1-DRL-Tex-0b-ALOT v1.3 - Improved Static Lighting",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}

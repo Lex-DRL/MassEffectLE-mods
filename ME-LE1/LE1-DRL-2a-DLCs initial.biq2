@@ -1,0 +1,259 @@
+{
+  "game": "LE1",
+  "description": "Main (initial) pack of DLC-type mods",
+  "restorebeforeinstall": false,
+  "mods": [
+    {
+      "moddescpath": "LE1\\Same-Gender Romances for LE1\\moddesc.ini",
+      "configurationtime": "2025-03-10T10:35:53.8274904-03:00",
+      "moddeschash": "95ed9671cce007ddc89b60261940a958",
+      "moddescsize": 1228,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/564?tab=files&file_id=4980",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "34CE4DC0",
+        "B874CA36"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Same-Gender Romances for LE1"
+    },
+    {
+      "moddescpath": "LE1\\Saren Stages LE\\moddesc.ini",
+      "configurationtime": "2025-03-10T10:36:18.386029-03:00",
+      "moddeschash": "cfca3a13707d9e58d7d7d4f33956ca21",
+      "moddescsize": 5497,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/666?tab=files&file_id=7341",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "A6ADE7AE",
+          "OriginalValue": "A6ADE7AE"
+        },
+        {
+          "IsPlus": true,
+          "Key": "428AD45C",
+          "OriginalValue": "428AD45C"
+        }
+      ],
+      "allchosenoptions": [
+        "A6ADE7AE",
+        "428AD45C"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Saren Stages LE"
+    },
+    {
+      "moddescpath": "LE1\\EnhancedClassic Saren Boss Encounters\\moddesc.ini",
+      "configurationtime": "2025-03-10T10:36:34.0896482-03:00",
+      "moddeschash": "7c65e4163609c00752071eef26536451",
+      "moddescsize": 2920,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/542?tab=files&file_id=12256",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "4546F1A9",
+          "OriginalValue": "4546F1A9"
+        }
+      ],
+      "allchosenoptions": [
+        "A6D48471",
+        "F5FD34A1",
+        "4546F1A9"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Enhanced/Classic Saren Boss Encounters"
+    },
+    {
+      "moddescpath": "LE1\\Dr Heart Experiments\\moddesc.ini",
+      "configurationtime": "2025-03-10T10:36:34.1709006-03:00",
+      "moddeschash": "ca708d51b43b93b7187fe21c55895888",
+      "moddescsize": 692,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/597?tab=files&file_id=12220",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Dr. Heart Experiments"
+    },
+    {
+      "moddescpath": "LE1\\Faster Airlock\\moddesc.ini",
+      "configurationtime": "2025-03-10T10:36:34.2175738-03:00",
+      "moddeschash": "17ab1b36fe7dce7a9eb059286249bc38",
+      "moddescsize": 360,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/753?tab=files&file_id=8340",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Faster Airlock"
+    },
+    {
+      "moddescpath": "LE1\\Improved Wards Skybox (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T10:36:40.0748608-03:00",
+      "moddeschash": "416717d211154e7881be53ae5b6fddf9",
+      "moddescsize": 1120,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1176?tab=files&file_id=4218",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "7F333434",
+          "OriginalValue": "7F333434"
+        }
+      ],
+      "allchosenoptions": [
+        "7F333434"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Improved Wards Skybox (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\Less Revealing Benezia\\moddesc.ini",
+      "configurationtime": "2025-03-10T10:36:42.3168987-03:00",
+      "moddeschash": "2164ef9d5a93af5fa0793a762f6e9039",
+      "moddescsize": 797,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/852?tab=files&file_id=2968",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "B5BF95DA"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Less Revealing Benezia"
+    },
+    {
+      "moddescpath": "LE1\\Paragade Persuasion\\moddesc.ini",
+      "configurationtime": "2025-03-10T10:36:42.386543-03:00",
+      "moddeschash": "793e4fa430ed0d58f59fa6463f6e137c",
+      "moddescsize": 470,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1673?tab=files&file_id=6687",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Paragade Persuasion"
+    },
+    {
+      "moddescpath": "LE1\\Pinnacle Station DLC\\moddesc.ini",
+      "configurationtime": "2025-03-10T10:36:42.5606258-03:00",
+      "moddeschash": "945f9b214547213cb6cb872728157d59",
+      "moddescsize": 980,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/832?tab=files&file_id=10668",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Pinnacle Station DLC"
+    },
+    {
+      "moddescpath": "LE1\\Prothean Consistency Mod (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T10:36:45.2772687-03:00",
+      "moddeschash": "904a98e9cc487aa656b452d61e602d16",
+      "moddescsize": 700,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1538?tab=files&file_id=12238",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Prothean Consistency Mod (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\Respecialization Console (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T10:36:45.4156727-03:00",
+      "moddeschash": "5a91eafef95ed4f9028a60134657e10f",
+      "moddescsize": 377,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/2226?tab=files&file_id=12302",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Respecialization Console (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\Return to Normandy LE1\\moddesc.ini",
+      "configurationtime": "2025-03-10T10:36:45.6177449-03:00",
+      "moddeschash": "1e9a34c4de9912a13b2db7ea1256a1b2",
+      "moddescsize": 377,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1580?tab=files&file_id=6341",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Return to Normandy LE1"
+    },
+    {
+      "moddescpath": "LE1\\Spectre - A Gameplay Rework (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T10:36:58.7011727-03:00",
+      "moddeschash": "390241936476ca99cc33b02d5ad1e3cd",
+      "moddescsize": 4198,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/42?tab=files&file_id=7543",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "DD5A48F6",
+          "OriginalValue": "DD5A48F6"
+        },
+        {
+          "IsPlus": true,
+          "Key": "77C598DB",
+          "OriginalValue": "77C598DB"
+        }
+      ],
+      "allchosenoptions": [
+        "DD5A48F6",
+        "77C598DB",
+        "11D247B6",
+        "5C218D70"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Spectre - A Gameplay Rework (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\UNC Morality\\moddesc.ini",
+      "configurationtime": "2025-03-10T10:36:58.7627194-03:00",
+      "moddeschash": "e0eac399c314dc4bdbe0d96dbe0d41e3",
+      "moddescsize": 390,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1394?tab=files&file_id=5381",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "UNC Morality"
+    },
+    {
+      "moddescpath": "LE1\\Casual Hubs for LE1\\moddesc.ini",
+      "configurationtime": "2025-03-10T10:37:13.0797456-03:00",
+      "moddeschash": "147f70b22810469b506373dc6e896efb",
+      "moddescsize": 1376,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/574?tab=files&file_id=8339",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "BD5BB938",
+        "A4D83CD6"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Casual Hubs for LE1"
+    },
+    {
+      "moddescpath": "LE1\\Halcyon Hairpack (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T10:37:13.8053653-03:00",
+      "moddeschash": "5dc7a34b1be41f64b146da8589a2dbe6",
+      "moddescsize": 541,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1497?tab=files&file_id=12225",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Halcyon Hairpack (LE1)"
+    }
+  ],
+  "asimods": [],
+  "texturemodfiles": [],
+  "queuename": "LE1-DRL-2a-DLCs initial",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}

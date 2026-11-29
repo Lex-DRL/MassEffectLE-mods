@@ -1,0 +1,35 @@
+{
+  "game": "LE1",
+  "description": "Mako banter",
+  "restorebeforeinstall": false,
+  "mods": [
+    {
+      "moddescpath": "LE1\\LE1 Sideloader Framework\\moddesc.ini",
+      "configurationtime": "0001-01-01T00:00:00",
+      "moddeschash": "717c020e27cf833224a7e6d174b17557",
+      "moddescsize": 483,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1309?tab=files&file_id=9703",
+      "userchosenoptions": null,
+      "allchosenoptions": null,
+      "haschosenoptions": false,
+      "IsStandalone": false,
+      "modname": "LE1 Sideloader Framework"
+    },
+    {
+      "moddescpath": "LE1\\Mako Squadmate Banter\\moddesc.ini",
+      "configurationtime": "0001-01-01T00:00:00",
+      "moddeschash": "78c96bc6615247f3211ad0c8c36b57ff",
+      "moddescsize": 552,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1310?tab=files&file_id=12292",
+      "userchosenoptions": null,
+      "allchosenoptions": null,
+      "haschosenoptions": false,
+      "IsStandalone": true,
+      "modname": "Mako Squadmate Banter"
+    }
+  ],
+  "asimods": [],
+  "texturemodfiles": [],
+  "queuename": "LE1-DRL-2c-Mako banter",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}

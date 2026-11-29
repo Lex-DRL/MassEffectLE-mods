@@ -1,0 +1,112 @@
+{
+  "game": "LE1",
+  "description": "Mods installed AFTER Diversification project.",
+  "restorebeforeinstall": false,
+  "mods": [
+    {
+      "moddescpath": "LE1\\Hot Labs Restored (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:56:50.8503846-03:00",
+      "moddeschash": "7569accdf782780f3abce1b7dd446da5",
+      "moddescsize": 687,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1708?tab=files&file_id=10194",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "6529D96E"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Hot Labs Restored (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\Punch Charles Saracino\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:57:03.2283482-03:00",
+      "moddeschash": "9571084b2c968351e15a6f27df53ffa5",
+      "moddescsize": 1895,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1524?tab=files&file_id=12817",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "2F87DEB1",
+          "OriginalValue": "2F87DEB1"
+        }
+      ],
+      "allchosenoptions": [
+        "2F87DEB1"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Punch Charles Saracino"
+    },
+    {
+      "moddescpath": "LE1\\Keepers Finders (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:57:09.5584989-03:00",
+      "moddeschash": "5b866b19cfbdfd60b55eb9e3aac3bbb6",
+      "moddescsize": 797,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1043?tab=files&file_id=12835",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "37707D10",
+        "AC203E71",
+        "051E4D6D"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Keepers Finders (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\Legendary Cutscenes (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:57:20.5480772-03:00",
+      "moddeschash": "1bcf9983dc0b40ef70927f5af0bba2da",
+      "moddescsize": 1952,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/2341?tab=files&file_id=10295",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "7CB508F6",
+        "B1A2E2CF"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Legendary Cutscenes (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\Unique Moons\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:57:21.6467817-03:00",
+      "moddeschash": "c8ce32b67dcd8591c75e979c6c7ce3c6",
+      "moddescsize": 441,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1735?tab=files&file_id=10333",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Unique Moons"
+    },
+    {
+      "moddescpath": "LE1\\Smoother GUI (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:57:54.8357923-03:00",
+      "moddeschash": "baa29f23ca43ac7ecf868dfaae2e5d39",
+      "moddescsize": 16763,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/2121?tab=files&file_id=9685",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "FakeOrange",
+          "OriginalValue": "FakeOrange"
+        }
+      ],
+      "allchosenoptions": [
+        "CFDFDA0A",
+        "FakeOrange",
+        "FakeNoneNoESP",
+        "FakeNoneRemoveHit",
+        "FakeNoneImput"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Smoother GUI (LE1)"
+    }
+  ],
+  "asimods": [],
+  "texturemodfiles": [],
+  "queuename": "LE1-DRL-4-post-Diversification",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}
