@@ -1,0 +1,137 @@
+{
+  "game": "LE1",
+  "description": "Base LEUITM, excluding any mod-variants",
+  "restorebeforeinstall": false,
+  "mods": [],
+  "asimods": [],
+  "texturemodfiles": [
+    {
+      "hash": "883631e42571999637e9faba89bf14b2",
+      "size": 19862407,
+      "path": "LE1\\AllianceUniformsLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "85d88c8a82d1565d80780056bc093291",
+      "size": 24997173,
+      "path": "LE1\\AndersonLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "3c6bc2bcef112bc379f78d26c407e4ff",
+      "size": 10768827,
+      "path": "LE1\\AshLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "2b84c48e2182ac8d66cb1d302f382c58",
+      "size": 9836378,
+      "path": "LE1\\AvinaLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "7f21e7649068015a0469d73c419a8151",
+      "size": 8910972,
+      "path": "LE1\\BatarianLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "54fa82027f08904c54057c4431f3391d",
+      "size": 262165522,
+      "path": "LE1\\BroShepLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "bdb1db43ef145a1109f503698b5a41ab",
+      "size": 6370754,
+      "path": "LE1\\ConsortDressLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "897406adb724bc9f82138e5ae609a562",
+      "size": 181261927,
+      "path": "LE1\\FemShepLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "ec6ec34b68621fb4d15d5502fcbd5a2c",
+      "size": 11634949,
+      "path": "LE1\\GarrusLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "635a007fd5ff111aba8af4feddd2013e",
+      "size": 1658934,
+      "path": "LE1\\HumanEyesLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "5e373ccd2dea3a5f71ae113ba4c451bc",
+      "size": 15152473,
+      "path": "LE1\\KaidanLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "affe81e4129655a3d8e655d5e2dde7da",
+      "size": 42204084,
+      "path": "LE1\\KrogansLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "99808bf4dcc8874eb12dea93fd803630",
+      "size": 4296879,
+      "path": "LE1\\NoveriaFrostedGlassLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "0770a412e270a6f53724ff804a47a295",
+      "size": 13429185,
+      "path": "LE1\\SalariansLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "984d4e7321b624bedfe196ded7fad49e",
+      "size": 14354824,
+      "path": "LE1\\SheplooLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "31c969f4920c5eb56d9731c88d438309",
+      "size": 35716352,
+      "path": "LE1\\TuriansLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "4061e4aaf8f73dd8b8d291684456916c",
+      "size": 205909,
+      "path": "LE1\\VFXFixesLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "e3293ccb59f5fb005d39bc3f16680941",
+      "size": 59426342,
+      "path": "LE1\\VirmireHDSandsLEUITM.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    }
+  ],
+  "queuename": "LE1-DRL-Tex-1a-LEUITM - no variants",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}

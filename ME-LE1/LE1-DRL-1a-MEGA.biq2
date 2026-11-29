@@ -1,0 +1,102 @@
+{
+  "game": "LE1",
+  "description": "Mega-mods + frameworks.",
+  "restorebeforeinstall": false,
+  "mods": [
+    {
+      "moddescpath": "LE1\\A Lot of Videos for LE1\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:09:10.7004693-03:00",
+      "moddeschash": "e3405f72a2d454330555215d79ebd47c",
+      "moddescsize": 554,
+      "downloadlink": null,
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "A Lot of Videos for LE1"
+    },
+    {
+      "moddescpath": "LE1\\LE1 Community Patch\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:09:20.0721507-03:00",
+      "moddeschash": "541af841f91b4aeba4179a8eca89b91a",
+      "moddescsize": 710,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/23?tab=files&file_id=9716",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "LE1 Community Patch"
+    },
+    {
+      "moddescpath": "LE1\\LE1 Definitive Audio Overhaul\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:09:31.7770977-03:00",
+      "moddeschash": "e8a548100ef5a6cf68dd69936caba5ae",
+      "moddescsize": 490,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1560?tab=files&file_id=6232",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "LE1 Definitive Audio Overhaul"
+    },
+    {
+      "moddescpath": "LE1\\Myriad Pro Begone (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:09:38.9549843-03:00",
+      "moddeschash": "29a27d04802bf29e93cdb09187254135",
+      "moddescsize": 1165,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1070?tab=files&file_id=14199",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "2A51143C",
+          "OriginalValue": "2A51143C"
+        }
+      ],
+      "allchosenoptions": [
+        "2A51143C"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Myriad Pro Begone (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\Myriad Pro Begone - HTE (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:09:48.4227031-03:00",
+      "moddeschash": "1a7ec306bf2d181437b31bb13a85a7a0",
+      "moddescsize": 735,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/2299?tab=files&file_id=9374",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "2A51143C",
+          "OriginalValue": "2A51143C"
+        }
+      ],
+      "allchosenoptions": [
+        "2A51143C"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Myriad Pro Begone - HTE (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\Shorter (or Skipped) Galaxy Map Cutscenes\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:10:10.3982529-03:00",
+      "moddeschash": "1acd5a53ec1d584cde4d6576aacab1c2",
+      "moddescsize": 2009,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/2422?tab=files&file_id=9873",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "89B87B50",
+        "8CDB6A15"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Shorter (or Skipped) Galaxy Map Cutscenes"
+    }
+  ],
+  "asimods": [],
+  "texturemodfiles": [],
+  "queuename": "LE1-DRL-1a-MEGA",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}

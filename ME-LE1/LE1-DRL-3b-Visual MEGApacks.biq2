@@ -1,0 +1,66 @@
+{
+  "game": "LE1",
+  "description": "LE1 Diversification Project + other basegame-modifying mods, that need to be installed AFTER Community Patch and DLCs relying on it.",
+  "restorebeforeinstall": false,
+  "mods": [
+    {
+      "moddescpath": "LE1\\LE1 Diversification Project\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:55:43.315035-03:00",
+      "moddeschash": "d1260fb4f8e5df8dc24999e651c117a1",
+      "moddescsize": 7857,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1172?tab=files&file_id=10293",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "2A9A3C2E",
+          "OriginalValue": "2A9A3C2E"
+        },
+        {
+          "IsPlus": true,
+          "Key": "2DDF5968",
+          "OriginalValue": "2DDF5968"
+        },
+        {
+          "IsPlus": false,
+          "Key": "255F6631",
+          "OriginalValue": "255F6631"
+        },
+        {
+          "IsPlus": true,
+          "Key": "074712B4",
+          "OriginalValue": "074712B4"
+        }
+      ],
+      "allchosenoptions": [
+        "2D4887C5",
+        "4E0C51E3",
+        "62283032",
+        "260FC857",
+        "074712B4",
+        "2A9A3C2E",
+        "2DDF5968"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "LE1 Diversification Project"
+    },
+    {
+      "moddescpath": "LE1\\Kaidan Alenko Overhaul\\moddesc.ini",
+      "configurationtime": "2025-03-10T18:56:11.9780114-03:00",
+      "moddeschash": "25ca1c66ffff204040145c2e70487b5b",
+      "moddescsize": 7041,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1213?tab=files&file_id=4488",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "D8129EF5"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Kaidan Alenko Overhaul"
+    }
+  ],
+  "asimods": [],
+  "texturemodfiles": [],
+  "queuename": "LE1-DRL-3b-Visual MEGApacks",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}

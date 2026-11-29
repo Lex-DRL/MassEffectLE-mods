@@ -1,0 +1,18 @@
+{
+  "game": "LE1",
+  "description": "Vanilla-friendly, exhaustive and easy to install graphical overhaul mod for the Mass Effect Trilogy.",
+  "restorebeforeinstall": false,
+  "mods": [],
+  "asimods": [],
+  "texturemodfiles": [
+    {
+      "hash": "8b7a34cc1b035b4af7298cdb91e13654",
+      "size": 184056102,
+      "path": "LE1\\ALOT_UPDATE_LE1_v1.3.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    }
+  ],
+  "queuename": "LE1-DRL-Tex-0a-ALOT v1.3 - base",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}

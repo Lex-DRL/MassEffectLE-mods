@@ -1,0 +1,23 @@
+{
+  "game": "LE1",
+  "description": "ASI mods",
+  "restorebeforeinstall": false,
+  "mods": [],
+  "asimods": [
+    {
+      "updategroup": 29,
+      "version": 2
+    },
+    {
+      "updategroup": 32,
+      "version": 8
+    },
+    {
+      "updategroup": 44,
+      "version": 1
+    }
+  ],
+  "texturemodfiles": [],
+  "queuename": "LE1-DRL-0-ASI",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}

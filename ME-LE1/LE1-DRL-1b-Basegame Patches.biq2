@@ -1,0 +1,225 @@
+{
+  "game": "LE1",
+  "description": "Basegame-modifying mods",
+  "restorebeforeinstall": false,
+  "mods": [
+    {
+      "moddescpath": "LE1\\Advanced Weapon Models for LE1\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:10:34.2231912-03:00",
+      "moddeschash": "95782f15a32561f4ca5e040d1d76526f",
+      "moddescsize": 572,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/853?tab=files&file_id=4072",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Advanced Weapon Models for LE1"
+    },
+    {
+      "moddescpath": "LE1\\Black Market License (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:10:40.9981779-03:00",
+      "moddeschash": "052b85c80b078d5008ee1cabec9835f3",
+      "moddescsize": 1228,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/661?tab=files&file_id=10157",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Black Market License (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\Elements of Comparative Weaponry (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:10:41.7013713-03:00",
+      "moddeschash": "e354c7327aeceebf76cecfe2e3780a9d",
+      "moddescsize": 530,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/639?tab=files&file_id=10287",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Elements of Comparative Weaponry (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\Combat Communication (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:10:42.0790584-03:00",
+      "moddeschash": "9bd32a981b9e773c46e4988f50284099",
+      "moddescsize": 1016,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1934?tab=files&file_id=7666",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Combat Communication (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\Movement Speed (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:10:55.7721139-03:00",
+      "moddeschash": "6d83238c5c5f284989af6de99ffb1f3d",
+      "moddescsize": 1123,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1055?tab=files&file_id=3700",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "2CD9ADD7"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Movement Speed (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\New Hairstyles for MShep - MELE1\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:11:24.6388497-03:00",
+      "moddeschash": "baed7fc05382b1a9c51ea1bd6b263592",
+      "moddescsize": 563,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/712?tab=files&file_id=2849",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "New Hairstyles for MShep - MELE1"
+    },
+    {
+      "moddescpath": "LE1\\Photo Mode QoL (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:11:32.0613654-03:00",
+      "moddeschash": "7280630c2a4a9a80a62560dbc6d8e25a",
+      "moddescsize": 931,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/421?tab=files&file_id=1544",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "10A58195",
+          "OriginalValue": "10A58195"
+        }
+      ],
+      "allchosenoptions": [
+        "2199A7B7",
+        "10A58195"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Photo Mode QoL (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\N7 MAKO (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:11:43.3207073-03:00",
+      "moddeschash": "d5d77878fe66ca96fe13af9bc0aad6de",
+      "moddescsize": 1104,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/309?tab=files&file_id=1270",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "B8025B8E"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "N7 MAKO (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\Remove Screen Shake for LE1\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:12:10.0070626-03:00",
+      "moddeschash": "124860c246985eb8345819fdbaa31067",
+      "moddescsize": 1615,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/110?tab=files&file_id=1254",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "14BBA702",
+          "OriginalValue": "14BBA702"
+        }
+      ],
+      "allchosenoptions": [
+        "6894F616",
+        "14BBA702"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Remove Screen Shake for LE1"
+    },
+    {
+      "moddescpath": "LE1\\Proper Convo-Cutscene Skipper (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:12:28.9361853-03:00",
+      "moddeschash": "a591b311776a3d0ea3933c402ebab93b",
+      "moddescsize": 1392,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1681?tab=files&file_id=6730",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "66F733A1",
+        "5C5F2456"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Proper Convo-Cutscene Skipper (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\Scoped Overheat\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:12:30.4404417-03:00",
+      "moddeschash": "25da21c0a3af704bf38d7243444d915e",
+      "moddescsize": 320,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1813?tab=files&file_id=7244",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Scoped Overheat"
+    },
+    {
+      "moddescpath": "LE1\\Skip Minigames (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:12:31.1923365-03:00",
+      "moddeschash": "709b66ec6aebc721f78e49f0376f3ebf",
+      "moddescsize": 654,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/360?tab=files&file_id=1421",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Skip Minigames (LE1)"
+    },
+    {
+      "moddescpath": "LE1\\Storm Improvements\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:12:31.5365098-03:00",
+      "moddeschash": "b35a72be22f07c04f77718232c408539",
+      "moddescsize": 710,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1971?tab=files&file_id=7864",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Storm Improvements"
+    },
+    {
+      "moddescpath": "LE1\\Unlimited Sprint and Boost\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:12:33.1534345-03:00",
+      "moddeschash": "c5137853b1e9f35ae1c49fd248821d83",
+      "moddescsize": 313,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/337?tab=files&file_id=6987",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Unlimited Sprint and Boost"
+    },
+    {
+      "moddescpath": "LE1\\XP Rescale (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-10T11:12:41.0222321-03:00",
+      "moddeschash": "849924040267deb1cd393f1ea1458525",
+      "moddescsize": 3810,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/369?tab=files&file_id=9657",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "QuickRun",
+          "OriginalValue": "QuickRun"
+        }
+      ],
+      "allchosenoptions": [
+        "QuickRun",
+        "E0D7B7F2"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "XP Rescale (LE1)"
+    }
+  ],
+  "asimods": [],
+  "texturemodfiles": [],
+  "queuename": "LE1-DRL-1b-Basegame Patches",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}

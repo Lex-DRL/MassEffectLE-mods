@@ -1,0 +1,37 @@
+{
+  "game": "LE1",
+  "description": "Hairy Sheploo",
+  "restorebeforeinstall": false,
+  "mods": [
+    {
+      "moddescpath": "LE1\\Hairy Sheploo (LE1)\\moddesc.ini",
+      "configurationtime": "2025-03-14T13:04:59.5612482-03:00",
+      "moddeschash": "1ede1083a95804408f04d591830e9e0f",
+      "moddescsize": 3422,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/7?tab=files&file_id=9218",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "819DC72E",
+          "OriginalValue": "819DC72E"
+        },
+        {
+          "IsPlus": true,
+          "Key": "2B9DF1C3",
+          "OriginalValue": "2B9DF1C3"
+        }
+      ],
+      "allchosenoptions": [
+        "819DC72E",
+        "2B9DF1C3"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Hairy Sheploo (LE1)"
+    }
+  ],
+  "asimods": [],
+  "texturemodfiles": [],
+  "queuename": "LE1-DRL-2d-HairySheploo",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}
