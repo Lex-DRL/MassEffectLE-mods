@@ -1,0 +1,23 @@
+{
+  "game": "LE2",
+  "description": "All pre-texture mods",
+  "restorebeforeinstall": false,
+  "mods": [],
+  "asimods": [
+    {
+      "updategroup": 30,
+      "version": 2
+    },
+    {
+      "updategroup": 45,
+      "version": 2
+    },
+    {
+      "updategroup": 89,
+      "version": 3
+    }
+  ],
+  "texturemodfiles": [],
+  "queuename": "LE2-DRL-0-ASI",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}

@@ -1,0 +1,869 @@
+{
+  "game": "LE2",
+  "description": "non-texture mods",
+  "restorebeforeinstall": false,
+  "mods": [
+    {
+      "moddescpath": "LE2\\Myriad Pro Begone (LE2)\\moddesc.ini",
+      "configurationtime": "2026-12-05T23:58:32.2198658-03:00",
+      "moddeschash": "3035d7bb8e56fadcb7b8a71106f51902",
+      "moddescsize": 575,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1070?tab=files&file_id=14199",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Myriad Pro Begone (LE2)"
+    },
+    {
+      "moddescpath": "LE2\\Myriad Pro Begone - HTE (LE2)\\moddesc.ini",
+      "configurationtime": "2026-12-05T23:58:34.0799324-03:00",
+      "moddeschash": "a7e065dcbb0edc38e63cb5839d4d500a",
+      "moddescsize": 451,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/2299?tab=files&file_id=9374",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Myriad Pro Begone - HTE (LE2)"
+    },
+    {
+      "moddescpath": "LE2\\A Lot of Videos for LE2\\moddesc.ini",
+      "configurationtime": "2026-12-05T23:58:35.710552-03:00",
+      "moddeschash": "a2b92658ad70a80f0e76c93478c17df8",
+      "moddescsize": 627,
+      "downloadlink": null,
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "A Lot of Videos for LE2"
+    },
+    {
+      "moddescpath": "LE2\\A Lot of Textures (ALOT) for LE2\\moddesc.ini",
+      "configurationtime": "2026-12-05T23:59:19.4668922-03:00",
+      "moddeschash": "aa73bf0b54b2e0f4566de538d2ac7d94",
+      "moddescsize": 541,
+      "downloadlink": null,
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "A Lot of Textures (ALOT) for LE2"
+    },
+    {
+      "moddescpath": "LE2\\Improved Static Lighting for LE2\\moddesc.ini",
+      "configurationtime": "2026-12-05T23:59:21.0531743-03:00",
+      "moddeschash": "69d59d13d41ce0a994c27928b9b421e6",
+      "moddescsize": 554,
+      "downloadlink": null,
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Improved Static Lighting for LE2"
+    },
+    {
+      "moddescpath": "LE2\\Unofficial LE2 Patch\\moddesc.ini",
+      "configurationtime": "2026-12-05T23:59:40.6228632-03:00",
+      "moddeschash": "b3d086bec613235cfaadbd3a46811f57",
+      "moddescsize": 1347,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/8?tab=files&file_id=14068",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Unofficial LE2 Patch"
+    },
+    {
+      "moddescpath": "LE2\\LE2 Prologue Framework\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:00:20.2538091-03:00",
+      "moddeschash": "c8202c3ffd3e7c09fcd8c3f9ca1428d9",
+      "moddescsize": 2965,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/2138?tab=files&file_id=14146",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "LE2 Prologue Framework"
+    },
+    {
+      "moddescpath": "LE2\\Genesis Intro Dialogue Undo Mod - Legendary Edition\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:00:41.283251-03:00",
+      "moddeschash": "b41b35d056be9519f836880ac83f8ccd",
+      "moddescsize": 2810,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/442?tab=files&file_id=8049",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "81FFF7B7",
+          "OriginalValue": "81FFF7B7"
+        },
+        {
+          "IsPlus": true,
+          "Key": "3A5183D7",
+          "OriginalValue": "3A5183D7"
+        }
+      ],
+      "allchosenoptions": [
+        "023CC3DC",
+        "3A5183D7",
+        "81FFF7B7"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Genesis Intro Dialogue Undo Mod - Legendary Edition"
+    },
+    {
+      "moddescpath": "LE2\\Conrad Verner Remembers\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:00:41.533258-03:00",
+      "moddeschash": "a374f6cc90bbb635597ab037a7537a7e",
+      "moddescsize": 1250,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/385?tab=files&file_id=8000",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Conrad Verner Remembers"
+    },
+    {
+      "moddescpath": "LE2\\Sheploo Neckseam Gap Bugfix (LE2)\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:00:41.7393759-03:00",
+      "moddeschash": "5e3f1a3cab93e03141b5fdfd28526c51",
+      "moddescsize": 596,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/3064?tab=files&file_id=12596",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Sheploo Neckseam Gap Bugfix (LE2)"
+    },
+    {
+      "moddescpath": "LE2\\Sheploo Appearance Consistency Project\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:00:42.3179846-03:00",
+      "moddeschash": "c8cbf76be7224daa03b2bc1e7019afb0",
+      "moddescsize": 884,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/484?tab=files&file_id=3953",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Sheploo Appearance Consistency Project"
+    },
+    {
+      "moddescpath": "LE2\\Vignette Remover\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:00:43.0719443-03:00",
+      "moddeschash": "ca0705b631810d68617468d8e560f9d6",
+      "moddescsize": 448,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/428?tab=files&file_id=12714",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Vignette Remover"
+    },
+    {
+      "moddescpath": "LE2\\Reaper Husks Consistency Mod\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:00:49.2622939-03:00",
+      "moddeschash": "44b5a9e60be2d05007cb8c72644c6e29",
+      "moddescsize": 1463,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1082?tab=files&file_id=7998",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "DFF7BF99"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Reaper Husks Consistency Mod"
+    },
+    {
+      "moddescpath": "LE2\\Anderson & Hackett Consistency Mod\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:01:13.4084858-03:00",
+      "moddeschash": "9ac26b9f2568b43f8ed0d373faba7157",
+      "moddescsize": 2790,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1063?tab=files&file_id=12722",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "DAF93ECC",
+          "OriginalValue": "DAF93ECC"
+        },
+        {
+          "IsPlus": true,
+          "Key": "55BF948C",
+          "OriginalValue": "55BF948C"
+        }
+      ],
+      "allchosenoptions": [
+        "0DCE10AD",
+        "DAF93ECC",
+        "55BF948C"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Anderson & Hackett Consistency Mod"
+    },
+    {
+      "moddescpath": "LE2\\HD Romance Photos (LE2)\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:01:16.5538628-03:00",
+      "moddeschash": "278ae85787c046e10c67879e58ec6054",
+      "moddescsize": 886,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1807?tab=files&file_id=7232",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "5723310C"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "HD Romance Photos (LE2)"
+    },
+    {
+      "moddescpath": "LE2\\Kaidan Alenko Overhaul\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:01:18.0349358-03:00",
+      "moddeschash": "5b88f43168414a920da7d539d4836785",
+      "moddescsize": 905,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1217?tab=files&file_id=4515",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "5723310C"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Kaidan Alenko Overhaul"
+    },
+    {
+      "moddescpath": "LE2\\Jacob's Improved Teeth (LE2)\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:01:18.2323333-03:00",
+      "moddeschash": "a67acc22187e5c2fc1c872f8c482e295",
+      "moddescsize": 647,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/3154?tab=files&file_id=12977",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Jacob's Improved Teeth (LE2)"
+    },
+    {
+      "moddescpath": "LE2\\P4 Pride and Neurodivegent Bedsheets\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:02:02.0190671-03:00",
+      "moddeschash": "7568d6ab6c206ad1ec4cba00eea68ea3",
+      "moddescsize": 140349,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/351?tab=files&file_id=12860",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "BlackBaseBedding",
+          "OriginalValue": "BlackBaseBedding"
+        },
+        {
+          "IsPlus": true,
+          "Key": "4BB60C6D",
+          "OriginalValue": "4BB60C6D"
+        }
+      ],
+      "allchosenoptions": [
+        "BlackBaseBedding",
+        "60D71154",
+        "4BB60C6D",
+        "E183BC03",
+        "EA2FA708",
+        "218E92B5",
+        "31D0D100",
+        "668ABD01",
+        "A60C2663",
+        "D98C7FF4",
+        "260111A6",
+        "59814831"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "P4 Pride and Neurodivegent Bedsheets"
+    },
+    {
+      "moddescpath": "LE2\\Halcyon Hairpack (LE2)\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:02:02.9716505-03:00",
+      "moddeschash": "48286f31d49f8b0b0857b598fcc79fdb",
+      "moddescsize": 437,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1498?tab=files&file_id=12703",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Halcyon Hairpack (LE2)"
+    },
+    {
+      "moddescpath": "LE2\\New Hairstyles for MShep - MELE2\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:02:03.0953428-03:00",
+      "moddeschash": "e7ae58b3d21d82ed08e38f50cc89cdb3",
+      "moddescsize": 402,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/693?tab=files&file_id=2848",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "New Hairstyles for MShep - MELE2"
+    },
+    {
+      "moddescpath": "LE2\\Extended Galaxy Map LE2 BETA\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:02:07.9959581-03:00",
+      "moddeschash": "206d85134fc9229ccd99a9106355dc16",
+      "moddescsize": 2442,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/2535?tab=files&file_id=14664",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "ME1Clusters",
+        "ME3Clusters",
+        "5EFF5BB8"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Extended Galaxy Map LE2 BETA"
+    },
+    {
+      "moddescpath": "LE2\\Smoother GUI (LE2)\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:02:21.8750441-03:00",
+      "moddeschash": "315193768bfe10d42fe2f6bf51290b2f",
+      "moddescsize": 5652,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/2122?tab=files&file_id=12023",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "Myriad2",
+        "NoneSplashPrompt",
+        "NoneRemoveHit",
+        "ExtendedGMLE2",
+        "FakeNoneSmaller"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Smoother GUI (LE2)"
+    },
+    {
+      "moddescpath": "LE2\\Casual Hubs for LE2\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:03:17.3899937-03:00",
+      "moddeschash": "1a6db962149128181691b9d2111993a6",
+      "moddescsize": 5062,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1025?tab=files&file_id=9187",
+      "userchosenoptions": [
+        {
+          "IsPlus": false,
+          "Key": "41A1AC81",
+          "OriginalValue": "41A1AC81"
+        },
+        {
+          "IsPlus": true,
+          "Key": "67268EA2",
+          "OriginalValue": "67268EA2"
+        },
+        {
+          "IsPlus": true,
+          "Key": "ADD61AA4",
+          "OriginalValue": "ADD61AA4"
+        },
+        {
+          "IsPlus": true,
+          "Key": "036FF83F",
+          "OriginalValue": "036FF83F"
+        }
+      ],
+      "allchosenoptions": [
+        "23A11718",
+        "23EF2247",
+        "5E6936A8",
+        "67268EA2",
+        "7822C68D",
+        "DB2C8805",
+        "1ED33507",
+        "BF297D8D",
+        "ADD61AA4",
+        "036FF83F"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Casual Hubs for LE2"
+    },
+    {
+      "moddescpath": "LE2\\Expanded Shepard Armory (ESA) LE2\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:03:29.1199552-03:00",
+      "moddeschash": "cfe1da75120bb3b4f656dc9b4fcfd376",
+      "moddescsize": 3809,
+      "downloadlink": null,
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "full"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Expanded Shepard Armory (ESA) LE2"
+    },
+    {
+      "moddescpath": "LE2\\CerberusAlliance Uniform Consistency\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:03:40.5058958-03:00",
+      "moddeschash": "970381dafe8d8a933f9cd134ed9db0b6",
+      "moddescsize": 2378,
+      "downloadlink": null,
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "B7C239CD",
+        "D0B2470E"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Cerberus/Alliance Uniform Consistency"
+    },
+    {
+      "moddescpath": "LE2\\Alternate Squad Casuals for Casual Hubs 2\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:03:54.6038809-03:00",
+      "moddeschash": "1a3f8c3b8c30db346916721d98c4b64d",
+      "moddescsize": 3430,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1243?tab=files&file_id=9241",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "F4BE63D6",
+          "OriginalValue": "F4BE63D6"
+        },
+        {
+          "IsPlus": true,
+          "Key": "F5EF3149",
+          "OriginalValue": "F5EF3149"
+        }
+      ],
+      "allchosenoptions": [
+        "F4BE63D6",
+        "F5EF3149"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Alternate Squad Casuals for Casual Hubs 2"
+    },
+    {
+      "moddescpath": "LE2\\Shirtless Jacob\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:04:05.1272505-03:00",
+      "moddeschash": "564c49d01fa8055da6a0a6ce9f7277e2",
+      "moddescsize": 1795,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1164?tab=files&file_id=4178",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "45CB0B68",
+          "OriginalValue": "45CB0B68"
+        },
+        {
+          "IsPlus": true,
+          "Key": "D588B384",
+          "OriginalValue": "D588B384"
+        }
+      ],
+      "allchosenoptions": [
+        "DE35CE36",
+        "45CB0B68",
+        "D588B384"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Shirtless Jacob"
+    },
+    {
+      "moddescpath": "LE2\\Expanded Squadmate Armory (ESA Addon) LE2\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:04:05.370512-03:00",
+      "moddeschash": "7d65c153309e3300ec5a17ee2cd87b86",
+      "moddescsize": 906,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1846?tab=files&file_id=14429",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Expanded Squadmate Armory (ESA Addon) LE2"
+    },
+    {
+      "moddescpath": "LE2\\Morning's Underwear Retextures for Maleshep LE2\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:04:10.1731296-03:00",
+      "moddeschash": "710aeb0a093fe891f4c035fbaffdceaa",
+      "moddescsize": 5857,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1494?tab=files&file_id=13061",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "28F040E0"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Morning's Underwear Retextures for Maleshep LE2"
+    },
+    {
+      "moddescpath": "LE2\\LE2 Casuals as Armour Options\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:04:17.4522074-03:00",
+      "moddeschash": "f0085d4f7ab50535e102c12587b5f7c2",
+      "moddescsize": 950,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/335?tab=files&file_id=1755",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "F2AE41C3"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "LE2 Casuals as Armour Options"
+    },
+    {
+      "moddescpath": "LE2\\Immersive Citizens LE2\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:04:17.5084649-03:00",
+      "moddeschash": "bd16f5339dc53280f2bf28264abdcf52",
+      "moddescsize": 1097,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1680?tab=files&file_id=9102",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Immersive Citizens LE2"
+    },
+    {
+      "moddescpath": "LE2\\Interactive Intai'sei Apartment (LE2)\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:04:22.3309911-03:00",
+      "moddeschash": "3a05369631d94114190a386615950c34",
+      "moddescsize": 1972,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/2536?tab=files&file_id=13016",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "B7C239CD"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Interactive Intai'sei Apartment (LE2)"
+    },
+    {
+      "moddescpath": "LE2\\Instant Shadow Broker Rewards\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:04:26.4529087-03:00",
+      "moddeschash": "58b17b9a046ff1ab44c5f2f70cbec383",
+      "moddescsize": 1442,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1180?tab=files&file_id=7299",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "8A875C70"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Instant Shadow Broker Rewards"
+    },
+    {
+      "moddescpath": "LE2\\Early Recruitment\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:04:40.3602147-03:00",
+      "moddeschash": "c0724511bf7bc1e799e7f39948085c04",
+      "moddescsize": 10369,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/384?tab=files&file_id=14470",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "both",
+        "30898D0D",
+        "le2patch",
+        "93875ADD",
+        "husk",
+        "cerb",
+        "1ABF391B",
+        "8C1E7CDF",
+        "brokerdefault",
+        "huskinstalled",
+        "cerbinstalled"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Early Recruitment"
+    },
+    {
+      "moddescpath": "LE2\\Same-Gender Romances for LE2\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:04:47.1580214-03:00",
+      "moddeschash": "403eff07169c705035ddcd3219069002",
+      "moddescsize": 1525,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1115?tab=files&file_id=12386",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "CFD594C8",
+        "B874CA36"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Same-Gender Romances for LE2"
+    },
+    {
+      "moddescpath": "LE2\\Earlier Cabin Invites\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:05:46.8892646-03:00",
+      "moddeschash": "f2e6277e7e4d106692d638261e9e1b08",
+      "moddescsize": 5234,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1220?tab=files&file_id=13007",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "8582DE6C"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Earlier Cabin Invites"
+    },
+    {
+      "moddescpath": "LE2\\Optional Flirting Mod (LE2)\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:06:43.7109873-03:00",
+      "moddeschash": "6d7d01cde7e6ecbab0dbd9465f344990",
+      "moddescsize": 3950,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/839?tab=files&file_id=7515",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "1DE434F0",
+          "OriginalValue": "1DE434F0"
+        },
+        {
+          "IsPlus": true,
+          "Key": "FEF02229",
+          "OriginalValue": "FEF02229"
+        }
+      ],
+      "allchosenoptions": [
+        "1DE434F0",
+        "475F28E3",
+        "FEF02229"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Optional Flirting Mod (LE2)"
+    },
+    {
+      "moddescpath": "LE2\\Extended Romance Scenes\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:07:01.5445161-03:00",
+      "moddeschash": "f60624744a062b01f182bb93542b0ff3",
+      "moddescsize": 2666,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1198?tab=files&file_id=12280",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "FF031533",
+          "OriginalValue": "FF031533"
+        },
+        {
+          "IsPlus": true,
+          "Key": "35460EFC",
+          "OriginalValue": "35460EFC"
+        }
+      ],
+      "allchosenoptions": [
+        "FF031533",
+        "35460EFC"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Extended Romance Scenes"
+    },
+    {
+      "moddescpath": "LE2\\Overlord Morality Fix\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:07:03.0967532-03:00",
+      "moddeschash": "0f8232e7444dd0b99e48a807f4e4c16d",
+      "moddescsize": 602,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/468?tab=files&file_id=7106",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Overlord Morality Fix"
+    },
+    {
+      "moddescpath": "LE2\\One Probe All Resources\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:07:09.0009558-03:00",
+      "moddeschash": "9a9a1e580f25aa96f9a9e389a467844a",
+      "moddescsize": 921,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/149?tab=files&file_id=1337",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "684EC245",
+          "OriginalValue": "684EC245"
+        }
+      ],
+      "allchosenoptions": [
+        "684EC245"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "One Probe All Resources"
+    },
+    {
+      "moddescpath": "LE2\\P4 Improved Photo Mode - LE2\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:07:51.4297883-03:00",
+      "moddeschash": "61424b228f6eaca6690225b6a79946a1",
+      "moddescsize": 2615,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/332?tab=files&file_id=12382",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "4242E601",
+          "OriginalValue": "4242E601"
+        }
+      ],
+      "allchosenoptions": [
+        "82901B8A",
+        "6A3B134F",
+        "C7D94450",
+        "4242E601"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "P4 Improved Photo Mode - LE2"
+    },
+    {
+      "moddescpath": "LE2\\Remove Storm Screen Shake\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:07:52.5165903-03:00",
+      "moddeschash": "298652ad8a0c2118a9ad00d17c16defd",
+      "moddescsize": 358,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/329?tab=files&file_id=1258",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Remove Storm Screen Shake"
+    },
+    {
+      "moddescpath": "LE2\\Skip Mini Games\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:08:06.2338283-03:00",
+      "moddeschash": "01652a71d5cc3d3747fbf06bc01a2ce6",
+      "moddescsize": 1104,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/304?tab=files&file_id=1256",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "5A3B61FA",
+          "OriginalValue": "5A3B61FA"
+        }
+      ],
+      "allchosenoptions": [
+        "5A3B61FA"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Skip Mini Games"
+    },
+    {
+      "moddescpath": "LE2\\Proper Convo-Cutscene Skipper (LE2)\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:08:22.2755517-03:00",
+      "moddeschash": "5173753b535a1d74cd7431374190af81",
+      "moddescsize": 1432,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1682?tab=files&file_id=6704",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "66F733A1",
+        "5C5F2456"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Proper Convo-Cutscene Skipper (LE2)"
+    },
+    {
+      "moddescpath": "LE2\\Fish Feeder Mod\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:08:24.4082688-03:00",
+      "moddeschash": "c7b579a48b90bea1afb8177c4fd26225",
+      "moddescsize": 846,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1135?tab=files&file_id=14437",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Fish Feeder Mod"
+    },
+    {
+      "moddescpath": "LE2\\Paragade Persuasion\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:08:24.5492648-03:00",
+      "moddeschash": "b6554739ae60a269164c485c36b62787",
+      "moddescsize": 470,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/1673?tab=files&file_id=6687",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Paragade Persuasion"
+    },
+    {
+      "moddescpath": "LE2\\Unlimited Sprint\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:08:24.6134597-03:00",
+      "moddeschash": "841d0964e945295b11ce30a78b6e7e6a",
+      "moddescsize": 324,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/337?tab=files&file_id=6988",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Unlimited Sprint"
+    },
+    {
+      "moddescpath": "LE2\\ALOV for LE2 - Localisation Pack\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:08:24.8037081-03:00",
+      "moddeschash": "5fa1206fa42152dee9caf987473d1c60",
+      "moddescsize": 521,
+      "downloadlink": null,
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "ALOV for LE2 - Localisation Pack"
+    },
+    {
+      "moddescpath": "LE2\\Extended Galaxy Map LE2 BETA - RUS\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:08:37.6153839-03:00",
+      "moddeschash": "cc04a13ebf06ece5266a9151503fd7a3",
+      "moddescsize": 484,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/3605?tab=files&file_id=14673",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Extended Galaxy Map LE2 BETA - RUS"
+    },
+    {
+      "moddescpath": "LE2\\Legendary Revised Translation (LE2)\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:09:41.2170136-03:00",
+      "moddeschash": "1f8b7f9b63a9121e15bd8574dae376e6",
+      "moddescsize": 5318,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/2338?tab=files&file_id=12512",
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "6AC8D2BE",
+          "OriginalValue": "6AC8D2BE"
+        },
+        {
+          "IsPlus": true,
+          "Key": "C3426190",
+          "OriginalValue": "C3426190"
+        }
+      ],
+      "allchosenoptions": [
+        "6AC8D2BE",
+        "C3426190"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Legendary Revised Translation (LE2)"
+    },
+    {
+      "moddescpath": "LE2\\Legendary Revised Translation (LE2) - MPB\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:09:41.2944461-03:00",
+      "moddeschash": "119a24066a91b0aef690ff13ef1e45ca",
+      "moddescsize": 588,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/2338?tab=files&file_id=12512",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Legendary Revised Translation (LE2) - MPB"
+    },
+    {
+      "moddescpath": "LE2\\Legendary Revised Translation (LE2) - ULE2P\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:09:41.3548236-03:00",
+      "moddeschash": "570ee1372286d44e47f8cba684166248",
+      "moddescsize": 468,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/2338?tab=files&file_id=12512",
+      "userchosenoptions": [],
+      "allchosenoptions": [],
+      "haschosenoptions": true,
+      "IsStandalone": true,
+      "modname": "Legendary Revised Translation (LE2) - ULE2P"
+    }
+  ],
+  "asimods": [],
+  "texturemodfiles": [],
+  "queuename": "LE2-DRL-1-allNonTex",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n - Myriad Pro Begone (LE2)\r\n - Myriad Pro Begone - HTE (LE2)\r\n - A Lot of Videos for LE2\r\n - A Lot of Textures (ALOT) for LE2\r\n - Improved Static Lighting for LE2\r\n - Unofficial LE2 Patch\r\n - LE2 Prologue Framework\r\n - Genesis Intro Dialogue Undo Mod - Legendary Edition\r\n - Conrad Verner Remembers\r\n - Sheploo Neckseam Gap Bugfix (LE2)\r\n - Sheploo Appearance Consistency Project\r\n - Vignette Remover\r\n - Reaper Husks Consistency Mod\r\n - Anderson & Hackett Consistency Mod\r\n - HD Romance Photos (LE2)\r\n - Kaidan Alenko Overhaul\r\n - Jacob's Improved Teeth (LE2)\r\n - P4 Pride and Neurodivegent Bedsheets\r\n - Halcyon Hairpack (LE2)\r\n - New Hairstyles for MShep - MELE2\r\n - Extended Galaxy Map LE2 BETA\r\n - Smoother GUI (LE2)\r\n - Casual Hubs for LE2\r\n - Expanded Shepard Armory (ESA) LE2\r\n - Cerberus/Alliance Uniform Consistency\r\n - Alternate Squad Casuals for Casual Hubs 2\r\n - Shirtless Jacob\r\n - Expanded Squadmate Armory (ESA Addon) LE2\r\n - Morning's Underwear Retextures for Maleshep LE2\r\n - LE2 Casuals as Armour Options\r\n - Immersive Citizens LE2\r\n - Interactive Intai'sei Apartment (LE2)\r\n - Instant Shadow Broker Rewards\r\n - Early Recruitment\r\n - Same-Gender Romances for LE2\r\n - Earlier Cabin Invites\r\n - Optional Flirting Mod (LE2)\r\n - Extended Romance Scenes\r\n - Overlord Morality Fix\r\n - One Probe All Resources\r\n - P4 Improved Photo Mode - LE2\r\n - Remove Storm Screen Shake\r\n - Skip Mini Games\r\n - Proper Convo-Cutscene Skipper (LE2)\r\n - Fish Feeder Mod\r\n - Paragade Persuasion\r\n - Unlimited Sprint\r\n - ALOV for LE2 - Localisation Pack\r\n - Extended Galaxy Map LE2 BETA - RUS\r\n - Legendary Revised Translation (LE2)\r\n - Legendary Revised Translation (LE2) - MPB\r\n - Legendary Revised Translation (LE2) - ULE2P\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}
