@@ -1,0 +1,25 @@
+{
+  "game": "LE2",
+  "description": "Wraith Eyes",
+  "restorebeforeinstall": false,
+  "mods": [],
+  "asimods": [],
+  "texturemodfiles": [
+    {
+      "hash": "77caebefb91908e9ecf29b23091bba92",
+      "size": 4667200,
+      "path": "LE2\\Wraith Eyes 2.0.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "d54f72ccb06b79c2ab291a94d64aa30a",
+      "size": 1566642,
+      "path": "LE2\\Cybernetic Renegade Eyes.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    }
+  ],
+  "queuename": "LE2-DRL-2-Tex-3-Wraith Eyes",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}

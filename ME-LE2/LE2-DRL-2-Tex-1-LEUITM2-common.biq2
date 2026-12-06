@@ -1,0 +1,291 @@
+{
+  "game": "LE2",
+  "description": "MEM patches: LEUITM, excluding any mod-variants",
+  "restorebeforeinstall": false,
+  "mods": [],
+  "asimods": [],
+  "texturemodfiles": [
+    {
+      "hash": "82fd700ee76ac9ad48e044cf4c03addd",
+      "size": 19862407,
+      "path": "LE2\\AllianceUniformsLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "ddc69e96906af79bbb783bdb0ff011a2",
+      "size": 24997173,
+      "path": "LE2\\AndersonLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "0e5ca2dae95aa46ff48283cdb369db41",
+      "size": 25550391,
+      "path": "LE2\\AriaLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "c1db195591abb940c1e86ce5b5c3c004",
+      "size": 10369700,
+      "path": "LE2\\AshLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "6785bd789d5a89d4338192704d22f5fb",
+      "size": 8910972,
+      "path": "LE2\\BatarianLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "bc54a0de81f506171d910c4be4bf8a64",
+      "size": 273021930,
+      "path": "LE2\\BroshepLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "87430f30448f0072891a5505c2131b82",
+      "size": 46541332,
+      "path": "LE2\\CerberusUniformsLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "d6bae9c433f184522feab9e8e98410c1",
+      "size": 9616011,
+      "path": "LE2\\ChakwasLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "3da27a5e273c0797ba77e69660c35787",
+      "size": 75233596,
+      "path": "LE2\\CollectorsLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "28b3e9413a249992c0f79c952eb0eaea",
+      "size": 103825221,
+      "path": "LE2\\EndBossLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "5d3fcd96873c83eeee49989bab8be642",
+      "size": 21207639,
+      "path": "LE2\\EnvironmentFixesLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "9e2487633f3858b63aa40ace22ee1095",
+      "size": 188742832,
+      "path": "LE2\\FemShepLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "ecdf98d2f295a4d8904644e5de781e36",
+      "size": 60554001,
+      "path": "LE2\\FeronLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "6272f8babb91c6bf95f6a53d697716b7",
+      "size": 149348146,
+      "path": "LE2\\GruntLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "a930014a3dc8b1796b43c1e04d7af98f",
+      "size": 3388426,
+      "path": "LE2\\Human_Eyes_LEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "ee68c77233e5ee3450813507ac2de62c",
+      "size": 144091097,
+      "path": "LE2\\JackLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "35951f56b46cc20590c8ac2b80d6b05a",
+      "size": 131287892,
+      "path": "LE2\\JacobLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "e603cbe17c7655f313f736a6a84576d2",
+      "size": 14024674,
+      "path": "LE2\\KaidanLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "3abb11af2bd6e8e36ac474d5ec1754e0",
+      "size": 95091535,
+      "path": "LE2\\KasumiLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "e70b39eb9d33d6992305c3a247f97c8f",
+      "size": 38579229,
+      "path": "LE2\\KolyatLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "c7ed5670d4f6ef2bb0590edc51459aea",
+      "size": 42204084,
+      "path": "LE2\\KrogansLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "ddc0d3eee3e0c52d1b05b067b716c601",
+      "size": 158820310,
+      "path": "LE2\\LegionLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "d5a335d5121de5b81836864d972b178a",
+      "size": 47932578,
+      "path": "LE2\\LiaraArmorLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "70280ea79891b73d9288ab7ed6fdcca3",
+      "size": 112068182,
+      "path": "LE2\\MIrandaLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "a086a4ed7d491dbcb8472c56a4c7dc99",
+      "size": 112912596,
+      "path": "LE2\\MordinLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "5f02d4e1a015c41537e2e1b8f2b5f9e5",
+      "size": 101213634,
+      "path": "LE2\\OverlordLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "0545320f84cb707612cf9b8e0ff75558",
+      "size": 56407871,
+      "path": "LE2\\QuariansLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "71248df1fa49f7df174fa401b5bdeec1",
+      "size": 13429185,
+      "path": "LE2\\SalariansLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "7428a1957acfa2ada84e23f2c3dc2b7a",
+      "size": 90520871,
+      "path": "LE2\\SamaraMorinthLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "0e70dfb77538102d3d003f3037b64970",
+      "size": 41272470,
+      "path": "LE2\\ScionLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "e2be64ac79d88055e39ebcd7bbf48556",
+      "size": 67560746,
+      "path": "LE2\\ShadowBrokerLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "14c53d448c8feabfff966c1f50153dc5",
+      "size": 14478982,
+      "path": "LE2\\SheplooLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "6fa3f0ba63f8ae939595310a06b41362",
+      "size": 105543199,
+      "path": "LE2\\TaliLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "b42fa9487362622df1992aa9973e3122",
+      "size": 33747252,
+      "path": "LE2\\TelaVasirLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "2930874bc22b564fd468e3857e6c6fd9",
+      "size": 163384856,
+      "path": "LE2\\ThaneLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "f0a5f0f37ff87fccd57f82258f67f1d0",
+      "size": 102654090,
+      "path": "LE2\\TIMLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "48003b741e8c4055f54b4936aebf6d38",
+      "size": 35716352,
+      "path": "LE2\\TuriansLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "31330961934a7a98ee88a414a09340e0",
+      "size": 42836498,
+      "path": "LE2\\VolusLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "61a1ada866254d9168ea868e6f7c97b9",
+      "size": 94338634,
+      "path": "LE2\\VorchaLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "a3dcc0f024d90b11977946b3b8c1895e",
+      "size": 150895397,
+      "path": "LE2\\ZaeedLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    }
+  ],
+  "queuename": "LE2-DRL-2-Tex-1-LEUITM2-common",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}

@@ -1,0 +1,39 @@
+{
+  "game": "LE2",
+  "description": "My (DRL's) choices for LEUITM textures with variants",
+  "restorebeforeinstall": false,
+  "mods": [],
+  "asimods": [],
+  "texturemodfiles": [
+    {
+      "hash": "58e67d7f97c05f0e0dbe4c6ff512d153",
+      "size": 53368039,
+      "path": "LE2\\AsariScalyLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "187a067abfc9696d69ddfef0aeab0c64",
+      "size": 228372059,
+      "path": "LE2\\GarrusFaceandArmorLEStyleLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "055cf1445f35568d149abdf4b121821d",
+      "size": 31567992,
+      "path": "LE2\\LiaraFaceOGTransitionLEUITM2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    },
+    {
+      "hash": "c4df738619cfbf46e2adb1445cc0d036",
+      "size": 37801298,
+      "path": "LE2\\WrexLeuitm2.mem",
+      "attachedtomoddescmod": false,
+      "intexturelibrary": true
+    }
+  ],
+  "queuename": "LE2-DRL-2-Tex-2-LEUITM2-variants",
+  "ImporterDescription": "Mods that will be installed by install group:\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+}
