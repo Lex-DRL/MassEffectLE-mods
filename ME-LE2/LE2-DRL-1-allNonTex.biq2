@@ -464,6 +464,20 @@
       "modname": "Shirtless Jacob"
     },
     {
+      "moddescpath": "LE2\\Invisible Vanilla Armour Parts (IVAP) LE2\\moddesc.ini",
+      "configurationtime": "2026-12-06T00:36:49.85394-03:00",
+      "moddeschash": "ba3c553521c0769d51ad65c1b31c9519",
+      "moddescsize": 1153,
+      "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/417?tab=files&file_id=1921",
+      "userchosenoptions": [],
+      "allchosenoptions": [
+        "FB262607"
+      ],
+      "haschosenoptions": true,
+      "IsStandalone": false,
+      "modname": "Invisible Vanilla Armour Parts (IVAP) LE2"
+    },
+    {
       "moddescpath": "LE2\\Expanded Squadmate Armory (ESA Addon) LE2\\moddesc.ini",
       "configurationtime": "2026-12-06T00:04:05.370512-03:00",
       "moddeschash": "7d65c153309e3300ec5a17ee2cd87b86",
@@ -491,13 +505,19 @@
     },
     {
       "moddescpath": "LE2\\LE2 Casuals as Armour Options\\moddesc.ini",
-      "configurationtime": "2026-12-06T00:04:17.4522074-03:00",
+      "configurationtime": "2026-12-06T00:37:00.6188878-03:00",
       "moddeschash": "f0085d4f7ab50535e102c12587b5f7c2",
       "moddescsize": 950,
       "downloadlink": "https://nexusmods.com/masseffectlegendaryedition/mods/335?tab=files&file_id=1755",
-      "userchosenoptions": [],
+      "userchosenoptions": [
+        {
+          "IsPlus": true,
+          "Key": "4EB319B7",
+          "OriginalValue": "4EB319B7"
+        }
+      ],
       "allchosenoptions": [
-        "F2AE41C3"
+        "4EB319B7"
       ],
       "haschosenoptions": true,
       "IsStandalone": false,
@@ -865,5 +885,5 @@
   "asimods": [],
   "texturemodfiles": [],
   "queuename": "LE2-DRL-1-allNonTex",
-  "ImporterDescription": "Mods that will be installed by install group:\r\n - Myriad Pro Begone (LE2)\r\n - Myriad Pro Begone - HTE (LE2)\r\n - A Lot of Videos for LE2\r\n - A Lot of Textures (ALOT) for LE2\r\n - Improved Static Lighting for LE2\r\n - Unofficial LE2 Patch\r\n - LE2 Prologue Framework\r\n - Genesis Intro Dialogue Undo Mod - Legendary Edition\r\n - Conrad Verner Remembers\r\n - Sheploo Neckseam Gap Bugfix (LE2)\r\n - Sheploo Appearance Consistency Project\r\n - Vignette Remover\r\n - Reaper Husks Consistency Mod\r\n - Anderson & Hackett Consistency Mod\r\n - HD Romance Photos (LE2)\r\n - Kaidan Alenko Overhaul\r\n - Jacob's Improved Teeth (LE2)\r\n - P4 Pride and Neurodivegent Bedsheets\r\n - Halcyon Hairpack (LE2)\r\n - New Hairstyles for MShep - MELE2\r\n - Extended Galaxy Map LE2 BETA\r\n - Smoother GUI (LE2)\r\n - Casual Hubs for LE2\r\n - Expanded Shepard Armory (ESA) LE2\r\n - Cerberus/Alliance Uniform Consistency\r\n - Alternate Squad Casuals for Casual Hubs 2\r\n - Shirtless Jacob\r\n - Expanded Squadmate Armory (ESA Addon) LE2\r\n - Morning's Underwear Retextures for Maleshep LE2\r\n - LE2 Casuals as Armour Options\r\n - Immersive Citizens LE2\r\n - Interactive Intai'sei Apartment (LE2)\r\n - Instant Shadow Broker Rewards\r\n - Early Recruitment\r\n - Same-Gender Romances for LE2\r\n - Earlier Cabin Invites\r\n - Optional Flirting Mod (LE2)\r\n - Extended Romance Scenes\r\n - Overlord Morality Fix\r\n - One Probe All Resources\r\n - P4 Improved Photo Mode - LE2\r\n - Remove Storm Screen Shake\r\n - Skip Mini Games\r\n - Proper Convo-Cutscene Skipper (LE2)\r\n - Fish Feeder Mod\r\n - Paragade Persuasion\r\n - Unlimited Sprint\r\n - ALOV for LE2 - Localisation Pack\r\n - Extended Galaxy Map LE2 BETA - RUS\r\n - Legendary Revised Translation (LE2)\r\n - Legendary Revised Translation (LE2) - MPB\r\n - Legendary Revised Translation (LE2) - ULE2P\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
+  "ImporterDescription": "Mods that will be installed by install group:\r\n - Myriad Pro Begone (LE2)\r\n - Myriad Pro Begone - HTE (LE2)\r\n - A Lot of Videos for LE2\r\n - A Lot of Textures (ALOT) for LE2\r\n - Improved Static Lighting for LE2\r\n - Unofficial LE2 Patch\r\n - LE2 Prologue Framework\r\n - Genesis Intro Dialogue Undo Mod - Legendary Edition\r\n - Conrad Verner Remembers\r\n - Sheploo Neckseam Gap Bugfix (LE2)\r\n - Sheploo Appearance Consistency Project\r\n - Vignette Remover\r\n - Reaper Husks Consistency Mod\r\n - Anderson & Hackett Consistency Mod\r\n - HD Romance Photos (LE2)\r\n - Kaidan Alenko Overhaul\r\n - Jacob's Improved Teeth (LE2)\r\n - P4 Pride and Neurodivegent Bedsheets\r\n - Halcyon Hairpack (LE2)\r\n - New Hairstyles for MShep - MELE2\r\n - Extended Galaxy Map LE2 BETA\r\n - Smoother GUI (LE2)\r\n - Casual Hubs for LE2\r\n - Expanded Shepard Armory (ESA) LE2\r\n - Cerberus/Alliance Uniform Consistency\r\n - Alternate Squad Casuals for Casual Hubs 2\r\n - Shirtless Jacob\r\n - Invisible Vanilla Armour Parts (IVAP) LE2\r\n - Expanded Squadmate Armory (ESA Addon) LE2\r\n - Morning's Underwear Retextures for Maleshep LE2\r\n - LE2 Casuals as Armour Options\r\n - Immersive Citizens LE2\r\n - Interactive Intai'sei Apartment (LE2)\r\n - Instant Shadow Broker Rewards\r\n - Early Recruitment\r\n - Same-Gender Romances for LE2\r\n - Earlier Cabin Invites\r\n - Optional Flirting Mod (LE2)\r\n - Extended Romance Scenes\r\n - Overlord Morality Fix\r\n - One Probe All Resources\r\n - P4 Improved Photo Mode - LE2\r\n - Remove Storm Screen Shake\r\n - Skip Mini Games\r\n - Proper Convo-Cutscene Skipper (LE2)\r\n - Fish Feeder Mod\r\n - Paragade Persuasion\r\n - Unlimited Sprint\r\n - ALOV for LE2 - Localisation Pack\r\n - Extended Galaxy Map LE2 BETA - RUS\r\n - Legendary Revised Translation (LE2)\r\n - Legendary Revised Translation (LE2) - MPB\r\n - Legendary Revised Translation (LE2) - ULE2P\r\n\nImporting will add this install group to Batch Installer. This does not import any of the listed mods."
 }
